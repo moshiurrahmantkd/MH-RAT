@@ -8,8 +8,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Extract and Push
         run: |
-          unzip -o project.zip
-          rm project.zip
+          unzip -o mh-rat.zip
+          rm mh-rat.zip
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git add .
